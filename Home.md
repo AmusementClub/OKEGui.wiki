@@ -1,4 +1,6 @@
-# One-Key Encoder GUI By VCB-Studio
+# One-Key Encoder GUI
+
+Original author VCB-Studio.
 
 ## 目录
 1. [安装](OKEGui%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E5%AE%89%E8%A3%85)
