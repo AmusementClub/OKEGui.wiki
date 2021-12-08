@@ -55,10 +55,12 @@ vpy 脚本文件指定了预处理方式。OKEGui 会读取 vpy 文件中两个�
     * MuxOption，封装格式，可选"Default", "Mka", "External", "ExtractOnly" 和 "Skip"。"Default"是默认值，表示正常封装；"Mka"表示额外封装在mka中；"External"表示外挂，会给文件加上CRC32；"ExtractOnly"只做抽取；"Skip"直接不抽取。
     * Language，语言。默认"jpn"，可选"eng", "chi", ...
     * Name，轨道的名称，比如"Main Audio"之类。
+    * Optional，默认 false，如果设置成 true，则在原盘不存在此条音轨时候忽略此项目；如果多条音轨均设置了 Optional，则他们要么同时存在要么同时不存在。
 * SubtitleTracks 是一个 json array，如果留空表示没有字幕。其中，json 适用的源有几条字幕，这个 array 必须有几个项目：
     * MuxOption，封装格式，可选"Default", "Mka", "External", "ExtractOnly" 和 "Skip"。效果同 AudioTracks。
     * Language，语言。默认"jpn"，可选"eng", "chi", ...
     * Name，轨道的名称，比如"Main Subtitle"之类。
+    * Optional，默认 false，参见上面音轨 Optional 的说明。
 * InputScript，输入脚本的全名。脚本文件**必须**跟 json 文件放在同一目录下。
 * Fps，脚本输出的帧率。可选 1.0, 23.976, 24.000, 25.000, 29.970, 50.000, 59.940。
 * FpsNum 和 FpsDen，当帧率不是上述七种之一时候，按照 vspipe 输出的帧率填写。比如 24 和 1，代表 24.000 fps。
